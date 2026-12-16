@@ -1,0 +1,56 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-16 02:39:46,358 [    INFO] Validating 24 files
+2026-12-16 02:39:57,241 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:39:57,270 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:39:57,306 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:39:57,761 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:39:57,831 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:39:57,854 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:39:58,247 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:39:58,753 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:40:20,155 [    INFO] [1/24] sub-BPAE-8bipolar-770kHz-02/sub-BPAE-8bipolar-770kHz-02_ses-Cross-directional-770kHz_image.nwb: 1 issue
+2026-12-16 02:40:20,822 [    INFO] [2/24] sub-BPAE-8unipolar-770kHz-01/sub-BPAE-8unipolar-770kHz-01_ses-Co-directional-770kHz_image.nwb: 1 issue
+2026-12-16 02:40:20,849 [    INFO] [3/24] sub-BPAE-8unipolar-1Hz-600ns-09/sub-BPAE-8unipolar-1Hz-600ns-09_ses-Co-directional-1Hz_image.nwb: 1 issue
+2026-12-16 02:40:21,116 [    INFO] [4/24] sub-BPAE-8bipolar-770kHz-09/sub-BPAE-8bipolar-770kHz-09_ses-Cross-directional-770kHz_image.nwb: 1 issue
+2026-12-16 02:40:21,619 [    INFO] [5/24] sub-BPAE-8bipolar-770kHz-10/sub-BPAE-8bipolar-770kHz-10_ses-Cross-directional-770kHz_image.nwb: 1 issue
+2026-12-16 02:40:22,289 [    INFO] [6/24] sub-BPAE-8bipolar-1Hz-12/sub-BPAE-8bipolar-1Hz-12_ses-Cross-directional-1Hz_image.nwb: 1 issue
+2026-12-16 02:40:22,516 [    INFO] [7/24] sub-BPAE-8bipolar-1Hz-05/sub-BPAE-8bipolar-1Hz-05_ses-Cross-directional-1Hz_image.nwb: 1 issue
+2026-12-16 02:40:22,558 [    INFO] [8/24] sub-BPAE-8unipolar-1Hz-04/sub-BPAE-8unipolar-1Hz-04_ses-Co-directional-1Hz_image.nwb: 1 issue
+2026-12-16 02:40:45,596 [    INFO] [9/24] sub-BPAE-8bipolar-1Hz-600ns-11/sub-BPAE-8bipolar-1Hz-600ns-11_ses-Cross-directional-1Hz_image.nwb: 1 issue
+2026-12-16 02:40:46,532 [    INFO] [10/24] sub-BPAE-8unipolar-770kHz-600ns-12/sub-BPAE-8unipolar-770kHz-600ns-12_ses-Co-directional-770kHz_image.nwb: 1 issue
+2026-12-16 02:40:46,917 [    INFO] [11/24] sub-BPAE-8unipolar-1Hz-600ns-08/sub-BPAE-8unipolar-1Hz-600ns-08_ses-Co-directional-1Hz_image.nwb: 1 issue
+2026-12-16 02:40:47,402 [    INFO] [12/24] sub-BPAE-8bipolar-770kHz-600ns-10/sub-BPAE-8bipolar-770kHz-600ns-10_ses-Cross-directional-770kHz_image.nwb: 1 issue
+2026-12-16 02:40:47,430 [    INFO] [13/24] sub-BPAE-8bipolar-1Hz-600ns-07/sub-BPAE-8bipolar-1Hz-600ns-07_ses-Cross-directional-1Hz_image.nwb: 1 issue
+2026-12-16 02:40:48,393 [    INFO] [14/24] sub-BPAE-8unipolar-770kHz-600ns-05/sub-BPAE-8unipolar-770kHz-600ns-05_ses-Co-directional-770kHz_image.nwb: 1 issue
+2026-12-16 02:40:48,730 [    INFO] [15/24] sub-BPAE-8unipolar-1Hz-600ns-03/sub-BPAE-8unipolar-1Hz-600ns-03_ses-Co-directional-1Hz_image.nwb: 1 issue
+2026-12-16 02:40:49,763 [    INFO] [16/24] sub-BPAE-8bipolar-1Hz-03/sub-BPAE-8bipolar-1Hz-03_ses-Cross-directional-1Hz_image.nwb: 1 issue
+2026-12-16 02:41:10,562 [    INFO] [17/24] sub-BPAE-8unipolar-770kHz-06/sub-BPAE-8unipolar-770kHz-06_ses-Co-directional-770kHz_image.nwb: 1 issue
+2026-12-16 02:41:12,228 [    INFO] [18/24] sub-BPAE-8unipolar-770kHz-600ns-02/sub-BPAE-8unipolar-770kHz-600ns-02_ses-Co-directional-770kHz_image.nwb: 1 issue
+2026-12-16 02:41:12,864 [    INFO] [19/24] sub-BPAE-8bipolar-770kHz-600ns-06/sub-BPAE-8bipolar-770kHz-600ns-06_ses-Cross-directional-770kHz_image.nwb: 1 issue
+2026-12-16 02:41:12,869 [    INFO] [20/24] sub-BPAE-8bipolar-770kHz-08/sub-BPAE-8bipolar-770kHz-08_ses-Cross-directional-770kHz_image.nwb: 1 issue
+2026-12-16 02:41:13,831 [    INFO] [21/24] sub-BPAE-8bipolar-1Hz-600ns-04/sub-BPAE-8bipolar-1Hz-600ns-04_ses-Cross-directional-1Hz_image.nwb: 1 issue
+2026-12-16 02:41:13,916 [    INFO] [22/24] sub-BPAE-8unipolar-1Hz-11/sub-BPAE-8unipolar-1Hz-11_ses-Co-directional-1Hz_image.nwb: 1 issue
+2026-12-16 02:41:14,027 [    INFO] [23/24] sub-BPAE-8bipolar-770kHz-600ns-01/sub-BPAE-8bipolar-770kHz-600ns-01_ses-Cross-directional-770kHz_image.nwb: 1 issue
+2026-12-16 02:41:14,907 [    INFO] [24/24] sub-BPAE-8unipolar-1Hz-07/sub-BPAE-8unipolar-1Hz-07_ses-Co-directional-1Hz_image.nwb: 1 issue
+2026-12-16 02:41:16,158 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 48
+By severity:
+  WARNING: 24
+  INFO: 24
+By validator:
+  dandi: 24
+  nwbinspector: 24
+By standard:
+  DANDI-LAYOUT: 24
+  N/A: 24
+2026-12-16 02:41:16,159 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.16-02.39.44Z-3875.log
+2026-12-16 02:41:16,907 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.16-02.41.16Z-10986.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
